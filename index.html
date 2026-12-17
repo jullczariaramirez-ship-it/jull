@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jull Czaria C. Ramirez | CTPRFISS Academic E-Portfolio</title>
+    <meta
+      name="description"
+      content="Academic e-portfolio for CTPRFISS (Social and Professional Issues) at National University – Mall of Asia, Section INF257."
+    />
+    <meta
+      property="og:title"
+      content="Social &amp; Professional Issues — CTPRFISS Student E-Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Documenting lessons, activities, and reflections in Social and Professional Issues (CTPRFISS) at NU MOA."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+    <!-- Fonts: Plus Jakarta Sans, Inter, and Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="site-header">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="CTPRFISS E-Portfolio Home">
+          <span class="brand-mark" aria-hidden="true">JC</span>
+          <span class="brand-text">
+            <strong id="brand-title">CTPRFISS</strong>
+            <span id="brand-subtitle">E-Portfolio · INF257</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+          <ul class="nav-list" id="nav-list"></ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================== HOME ==================== -->
+      <section class="hero-section" id="home" aria-labelledby="hero-headline">
+        <div class="hero-bg-decor" aria-hidden="true">
+          <span class="orb orb-1"></span>
+          <span class="orb orb-2"></span>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow eyebrow-gold" id="hero-eyebrow"></p>
+            <h1 class="hero-headline" id="hero-headline"></h1>
+            <p class="hero-description" id="hero-description"></p>
+
+            <div class="hero-actions">
+              <a class="btn btn-gold" id="hero-primary-cta" href="#midterm-lessons"></a>
+              <a class="btn btn-outline-light" id="hero-secondary-cta" href="#about"></a>
+            </div>
+
+            <div class="hero-meta-strip" id="hero-meta-strip"></div>
+          </div>
+
+          <div class="hero-profile-card reveal">
+            <div class="portrait-frame" id="hero-portrait-frame"></div>
+            <div class="hero-profile-info">
+              <span class="program-badge" id="hero-program-badge"></span>
+              <h2 class="student-display-name" id="hero-student-name"></h2>
+              <p class="student-school-line" id="hero-student-school"></p>
+              <p class="student-number-chip" id="hero-student-number"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course & Professor Quick Highlights + Philosophy Quote -->
+      <section class="section section-light" aria-label="Course and Professor Overview">
+        <div class="container">
+          <div class="overview-cards-grid reveal" id="home-overview-cards"></div>
+
+          <blockquote class="philosophy-banner reveal" id="home-philosophy-banner"></blockquote>
+        </div>
+      </section>
+
+      <!-- Portfolio Directory -->
+      <section class="section section-tinted" aria-labelledby="directory-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Quick Access</p>
+            <h2 class="section-title" id="directory-heading"></h2>
+            <p class="section-subtitle" id="directory-subtitle"></p>
+          </div>
+          <div class="directory-grid" id="portfolio-directory"></div>
+        </div>
+      </section>
+
+      <!-- Student Testimonial Video -->
+      <section class="section section-light" aria-labelledby="testimonial-heading">
+        <div class="container">
+          <div class="video-feature-card reveal" id="testimonial-section"></div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT ==================== -->
+      <section class="section section-tinted" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="about-eyebrow"></p>
+            <h2 class="section-title" id="about-heading"></h2>
+            <p class="section-subtitle" id="about-subtitle"></p>
+          </div>
+          <div class="about-grid" id="about-cards-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== MIDTERM: LESSONS ==================== -->
+      <section class="section section-light" id="midterm-lessons" aria-labelledby="midterm-lessons-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="midterm-lessons-eyebrow"></p>
+            <h2 class="section-title" id="midterm-lessons-heading"></h2>
+            <p class="section-subtitle" id="midterm-lessons-subtitle"></p>
+          </div>
+
+          <div class="lesson-banner reveal" id="midterm-lesson-banner"></div>
+
+          <div class="lesson-subgrid">
+            <article class="card reveal" id="lesson-outcomes-card"></article>
+            <div class="foundations-stack" id="lesson-foundations-stack"></div>
+          </div>
+
+          <div class="lesson-block reveal">
+            <h3 class="subsection-title" id="branches-heading"></h3>
+            <div class="branches-grid" id="lesson-branches-grid"></div>
+          </div>
+
+          <div class="lesson-block reveal">
+            <div class="block-head">
+              <h3 class="subsection-title" id="comparison-heading"></h3>
+              <p class="block-subtitle" id="comparison-subtitle"></p>
+            </div>
+            <div class="table-wrap" role="region" aria-labelledby="comparison-heading" tabindex="0">
+              <table class="comparison-table" id="ethics-comparison-table"></table>
+            </div>
+          </div>
+
+          <div class="lesson-block reveal" id="orientation-video-block"></div>
+        </div>
+      </section>
+
+      <!-- ==================== MIDTERM: ACTIVITIES ==================== -->
+      <section class="section section-tinted" id="midterm-activities" aria-labelledby="midterm-activities-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="midterm-activities-eyebrow"></p>
+            <h2 class="section-title" id="midterm-activities-heading"></h2>
+            <p class="section-subtitle" id="midterm-activities-subtitle"></p>
+          </div>
+          <div class="activities-grid" id="midterm-activities-grid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== MIDTERM: SELF-REFLECTION ==================== -->
+      <section class="section section-light" id="midterm-reflections" aria-labelledby="midterm-reflection-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="midterm-reflection-eyebrow"></p>
+            <h2 class="section-title" id="midterm-reflection-heading"></h2>
+            <p class="section-subtitle" id="midterm-reflection-subtitle"></p>
+          </div>
+          <article class="reading-card reveal" id="midterm-reflection-card"></article>
+        </div>
+      </section>
+
+      <!-- ==================== FINALS: LESSONS ==================== -->
+      <section class="section section-tinted" id="finals-lessons" aria-labelledby="finals-lessons-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="finals-lessons-eyebrow"></p>
+            <h2 class="section-title" id="finals-lessons-heading"></h2>
+            <p class="section-subtitle" id="finals-lessons-subtitle"></p>
+          </div>
+          <div class="empty-state-card reveal" id="finals-lessons-empty"></div>
+        </div>
+      </section>
+
+      <!-- ==================== FINALS: ACTIVITIES ==================== -->
+      <section class="section section-light" id="finals-activities" aria-labelledby="finals-activities-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="finals-activities-eyebrow"></p>
+            <h2 class="section-title" id="finals-activities-heading"></h2>
+            <p class="section-subtitle" id="finals-activities-subtitle"></p>
+          </div>
+          <div class="empty-state-card reveal" id="finals-activities-empty"></div>
+        </div>
+      </section>
+
+      <!-- ==================== FINALS: SELF-REFLECTIONS ==================== -->
+      <section class="section section-tinted" id="finals-reflections" aria-labelledby="finals-reflections-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="finals-reflections-eyebrow"></p>
+            <h2 class="section-title" id="finals-reflections-heading"></h2>
+            <p class="section-subtitle" id="finals-reflections-subtitle"></p>
+          </div>
+          <div class="empty-state-card reveal" id="finals-reflections-empty"></div>
+        </div>
+      </section>
+
+      <!-- ==================== REFERENCES ==================== -->
+      <section class="section section-light" id="references" aria-labelledby="references-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow" id="references-eyebrow"></p>
+            <h2 class="section-title" id="references-heading"></h2>
+            <p class="section-subtitle" id="references-subtitle"></p>
+          </div>
+          <div class="references-grid" id="references-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="footer-copy" id="footer-copyright"></p>
+          <p class="footer-meta" id="footer-meta"></p>
+        </div>
+        <div class="footer-right">
+          <p class="footer-student-no" id="footer-student-no"></p>
+          <a href="#home" class="back-to-top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== LIGHTBOX MODAL ==================== -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-title"
+      hidden
+    >
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-dialog">
+        <button
+          class="lightbox-close"
+          type="button"
+          aria-label="Close expanded image"
+          data-lightbox-close
+        >
+          ✕
+        </button>
+
+        <div class="lightbox-media-wrap">
+          <button
+            class="lightbox-nav lightbox-prev"
+            id="lightbox-prev"
+            type="button"
+            aria-label="Previous image"
+            hidden
+          >
+            ‹
+          </button>
+          <img class="lightbox-image" id="lightbox-image" src="" alt="" />
+          <button
+            class="lightbox-nav lightbox-next"
+            id="lightbox-next"
+            type="button"
+            aria-label="Next image"
+            hidden
+          >
+            ›
+          </button>
+        </div>
+
+        <div class="lightbox-caption-bar">
+          <div>
+            <h3 class="lightbox-title" id="lightbox-title"></h3>
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+          </div>
+          <div class="lightbox-meta" id="lightbox-meta"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/content.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
